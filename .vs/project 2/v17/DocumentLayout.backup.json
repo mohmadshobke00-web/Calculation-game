@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\OneDrive\\Desktop\\full stack road map\\Algorithms \u0026 Problem-Solving \u2013 Level 2\\project 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA6C4462-E7D5-4044-A0A6-921E48CC4A86}|project 2.vcxproj|C:\\Users\\DELL\\OneDrive\\Desktop\\full stack road map\\Algorithms \u0026 Problem-Solving \u2013 Level 2\\project 2\\project 2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EA6C4462-E7D5-4044-A0A6-921E48CC4A86}|project 2.vcxproj|solutionrelative:project 2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "project 2.cpp",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\full stack road map\\Algorithms \u0026 Problem-Solving \u2013 Level 2\\project 2\\project 2.cpp",
+              "RelativeDocumentMoniker": "project 2.cpp",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\full stack road map\\Algorithms \u0026 Problem-Solving \u2013 Level 2\\project 2\\project 2.cpp",
+              "RelativeToolTip": "project 2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-02T17:15:05.41Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
